@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home page</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">TechStore</a>
+
+    <ul class="nav-links">
+      <li class="welcome-text">
+        Hi, <span id="username"></span>
+      </li>
+      <li class="icon" id="favorites-btn">
+        <i class="fa-regular fa-heart"></i>
+      </li>
+      <li class="icon" id="cart-btn">
+        <i class="fa-solid fa-cart-shopping"></i>
+      </li>
+      <li><a href="#" onclick="logout()">Logout</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<div class="dropdowns">
+  <div id="cart-dropdown" class="dropdown">
+    <h4>Cart</h4>
+    <div id="cart-items"></div>
+  </div>
+
+  <div id="favorites-dropdown" class="dropdown">
+    <h4>Favorites</h4>
+    <div id="favorites-items"></div>
+  </div>
+</div>
+
+
+
+
+  <header class="main-header home-header">
+  <div class="header-content">
+    <h1>Your Favorite Tech, One Click Away</h1>
+    <p>
+      Discover premium gadgets, accessories, and devices designed to fit your lifestyle.
+    </p>
+
+    <div class="header-actions">
+      <input type="text" class="search-input" placeholder="Search for products..." />
+      <a href="#product-list" class="shop-btn">Shop Now</a>
+    </div>
+
+    <div class="header-features">
+      <span><i class="fa-solid fa-truck-fast"></i> Fast Delivery</span>
+      <span><i class="fa-solid fa-shield-halved"></i> Secure Payment</span>
+      <span><i class="fa-solid fa-star"></i> Top Quality</span>
+    </div>
+  </div>
+</header>
+
+
+
+
+  <section class="product">
+    <div class="container1" id="product-list"></div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2025 Shahd Eldwiny. All rights reserved.</p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/share/15rrc3BwAi/"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/shahd_eldwiny?igsh=d2w3NndnOWtycnFr"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/shahd-eldwiny-9783472a5?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/shahdeldwiny261"><i class='fab fa-github-alt'></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+  <script src="common.js"></script>
+</body>
+
+</html>

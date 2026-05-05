@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details</title>
+
+  <link rel="stylesheet" href="product.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">TechStore</a>
+
+      <ul class="nav-links">
+        <li class="welcome-text">
+          Hi, <span id="username"></span>
+        </li>
+        <li class="icon" id="favorites-btn">
+          <i class="fa-regular fa-heart"></i>
+        </li>
+        <li class="icon" id="cart-btn">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </li>
+        <li><a href="#" onclick="logout()">Logout</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Cart & Favorites Dropdowns -->
+  <div class="dropdowns">
+    <div id="cart-dropdown" class="dropdown">
+      <h4>Cart</h4>
+      <div id="cart-items"></div>
+    </div>
+
+    <div id="favorites-dropdown" class="dropdown">
+      <h4>Favorites</h4>
+      <div id="favorites-items"></div>
+    </div>
+  </div>
+
+  <header class="product-hero">
+    <div class="product-hero-content">
+      <a href="index.html" class="back-btn">
+        <i class="fa-solid fa-arrow-left"></i> Back to Shop
+      </a>
+      <h1>Product Overview</h1>
+      <p>Premium quality. Smart design. Built for everyday use.</p>
+    </div>
+  </header>
+
+  <section class="product">
+    <div class="container1">
+      <div class="product-card product-detail" id="product-detail">
+        <!-- محتوى المنتج سيتم إضافته عن طريق JS -->
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <p>&copy; 2025 Shahd Eldwiny. All rights reserved.</p>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/share/15rrc3BwAi/"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/shahd_eldwiny"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/shahd-eldwiny-9783472a5"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://github.com/shahdeldwiny261"><i class="fab fa-github-alt"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="product.js"></script>
+  <script src="common.js"></script>
+
+</body>
+</html>
